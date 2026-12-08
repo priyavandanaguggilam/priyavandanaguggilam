@@ -1,39 +1,43 @@
-Hi there, I'm Priya Vandana! 👋
- Aspiring Software Developer | Computer Science & Information Technology
+# Hi there, I'm Priya Vandana! 👋
+
+### Aspiring Software Developer | Computer Science & Information Technology
 
 I'm a B.Tech Computer Science and Information Technology student passionate about software development, problem-solving, and exploring emerging technologies.
 
-- 🎓 Education: B.Tech in Computer Science and Information Technology
-- 🏫 College: Lakireddy Bali Reddy College of Engineering
-- 📊 CGPA:8.2
+- 🎓 **Education:** B.Tech in Computer Science and Information Technology
+- 🏫 **College:** Lakireddy Bali Reddy College of Engineering
+- 📊 **CGPA:** 8.2
 - 💻 Interested in Software Development, Java, Python, Web Development and AI.
 - 🌱 Continuously learning and improving my technical skills.
 
+---
 
-🛠️ Technical Skills
-Programming Languages
+## 🛠️ Technical Skills
+
+**Programming Languages**
 - C
 - Java
 - Python
+- C++
 
-Web Technologies
+**Web Technologies**
 - HTML
 - CSS
 - JavaScript
 - React
 
-Database
+**Database**
 - MySQL
 - MongoDB
 
-Frameworks & Technologies
+**Frameworks & Technologies**
 - Flutter
 - Node.js
 - Express.js
 - REST APIs
 - Firebase
 
-Tools
+**Tools**
 - Git & GitHub
 - VS Code
 - IntelliJ IDEA
@@ -42,39 +46,43 @@ Tools
 - Postman
 - MySQL Workbench
 
+---
 
- 💼 Internship Experience
+## 💼 Internship Experience
 
-1. Codec Technologies – Software Programmer Intern
+**1. Codec Technologies – Software Programmer Intern**
 - Completed a 2-month internship.
 - Gained practical exposure to Java programming and software development.
 
-2. Shikara Embedded Pvt. Ltd. – AI & IoT Intern
+**2. Shikara Embedded Pvt. Ltd. – AI & IoT Intern**
 - Completed a 2-month internship.
 - Explored Artificial Intelligence and Internet of Things concepts.
 
- 🚀 Projects
+---
 
-1. Resolve X – Smart Complaint Management System
+## 🚀 Projects
+
+### 1. Resolve X – Smart Complaint Management System
 - Developed a complaint management application using the MERN stack.
 - Allows users to submit and track complaints.
 - Provides administrators with complaint management and status update functionality.
-- Technologies: MongoDB, Express.js, React.js, Node.js.
+- **Technologies:** MongoDB, Express.js, React.js, Node.js.
 
- 2. NetSage AI – AI-Based Network Troubleshooting
+### 2. NetSage AI – AI-Based Network Troubleshooting
 - Developed a Cisco-style network troubleshooting application.
 - Uses rule-based checks to identify common network configuration issues.
 - Includes optional AI-powered network diagnosis.
-- Technologies: Python, Streamlit, OpenAI API.
+- **Technologies:** Python, Streamlit, OpenAI API.
 
- 3. Hybrid Intelligent Stock Market Prediction System
+### 3. Hybrid Intelligent Stock Market Prediction System
 - Designed a machine learning-based stock market prediction system.
 - Focuses on market trend prediction using technical indicators and sentiment analysis.
 - Includes quantitative paper trading and risk assessment concepts.
-- Technologies: Python, Pandas, NumPy, Scikit-learn.
+- **Technologies:** Python, Pandas, NumPy, Scikit-learn.
 
+---
 
- 🏅 Certifications & Achievements
+## 🏅 Certifications & Achievements
 
 - AWS Certified Cloud Practitioner – Exam Completed.
 - Oracle Generative AI Certification.
@@ -83,7 +91,10 @@ Tools
 - NPTEL Certifications.
 - LBRCE Communication Hackathon 2K25 – Self-Introduction Best Performer.
 
- 📚 Core Computer Science Knowledge
+---
+
+## 📚 Core Computer Science Knowledge
+
 - Data Structures and Algorithms
 - Object-Oriented Programming
 - Database Management Systems
@@ -91,11 +102,17 @@ Tools
 - Computer Networks
 - Software Engineering
 
- 🔗 Connect With Me
-- GitHub:[priyavandanaguggilam](https://github.com/priyavandanaguggilam)
-- LinkedIn: [Priya Vandana](https://www.linkedin.com/in/guggilam-priya-vandana/)
+---
 
-💡 My Goal
+## 🔗 Connect With Me
+
+- **GitHub:** [priyavandanaguggilam](https://github.com/priyavandanaguggilam)
+- **LinkedIn:** [Priya Vandana](https://www.linkedin.com/in/guggilam-priya-vandana/)
+
+---
+
+### 💡 My Goal
+
 To continuously learn, build practical applications, strengthen my programming skills, and grow as a software developer.
 
-Thank you for visiting my profile! 😊
+**Thank you for visiting my profile! 😊**
