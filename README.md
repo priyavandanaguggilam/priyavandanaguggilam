@@ -18,7 +18,7 @@ I'm a B.Tech Computer Science and Information Technology student passionate abou
 - C
 - Java
 - Python
-- C++
+  
 
 **Web Technologies**
 - HTML
@@ -62,7 +62,7 @@ I'm a B.Tech Computer Science and Information Technology student passionate abou
 
 ## 🚀 Projects
 
-### 1. Resolve X – Smart Complaint Management System
+### 1. [Resolve X](https://resolve-x-complaint-management.vercel.app/) – Smart Complaint Management System
 - Developed a complaint management application using the MERN stack.
 - Allows users to submit and track complaints.
 - Provides administrators with complaint management and status update functionality.
